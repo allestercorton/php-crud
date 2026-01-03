@@ -1,0 +1,186 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 30px;
+  background: #f9fafb;
+  color: #333;
+}
+
+h2,
+h3 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+form input,
+form button {
+  margin: 5px 0;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+
+form input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
+}
+
+form button {
+  background: #4f46e5;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+form button:hover {
+  background: #4338ca;
+}
+
+table {
+  border-collapse: collapse;
+  width: 60%;
+  margin-top: 20px;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+td,
+th {
+  border: 1px solid #eee;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background: #f3f4f6;
+  font-weight: 600;
+}
+
+button {
+  padding: 5px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.pagination {
+  margin-top: 15px;
+}
+
+.pagination button {
+  margin: 0 3px;
+  padding: 6px 12px;
+  background: #e5e7eb;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.pagination button:hover {
+  background: #d1d5db;
+}
+
+/* message box */
+.msg {
+  margin: 15px 0;
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.success {
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #6ee7b7;
+}
+
+.error {
+  background: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #fca5a5;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.search-container {
+  position: relative;
+  margin: 20px 0;
+  display: inline-block;
+}
+
+.search-container .search-icon {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  color: #6b7280; /* gray-500 */
+  pointer-events: none;
+}
+
+#searchBox {
+  width: 250px;
+  padding: 8px 12px 8px 34px; /* extra left padding for icon */
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s ease;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+#searchBox:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+/* Logout button */
+#logoutBtn {
+  background: #dc2626; /* red-600 */
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s, transform 0.1s;
+  margin-bottom: 15px;
+}
+
+#logoutBtn:hover {
+  background: #b91c1c; /* darker red */
+}
+
+#logoutBtn:active {
+  transform: scale(0.97);
+}
+
+/* Action Btn */
+.actionBtn {
+  background: none;
+  color: #555;
+  font-size: 0.4rem;
+}
